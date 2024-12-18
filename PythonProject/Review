@@ -15,7 +15,7 @@ polecam, wygospodarować 2h, w których na spokojnie usiądzicie do tematu nauki
 Następny projekt:
 Zacznijcie to robić po nauczeniu się GITa, żeby łatwiej było wam poruszać się w projekcie.
 Trzeba będzie łączyć naukę i programowanie porjektu, zeby wykorzystać nową wiedzę w praktyce (to serio pomaga). Mówiliście, że nuda na studiach to dacie radę :) 
-
+Załóżcie sobie projekt na githubie, żeby łatwo śledzić zadania. https://www.youtube.com/watch?v=bUE846fGFec&ab_channel=MikeZornek
 - AI do wykorzystania w marketingu:
 REST API, które udostępnia endpoint POST na który przesyłamy url do strony, następnie pobieramy plik HTML z treścią.
 HTML wrzucamy do Ollama, żeby wygenerować post na social media o podanym artykule.
