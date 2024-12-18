@@ -1,8 +1,9 @@
 import chromadb
+# wszystko ma być po angielsku. zakaz używania polskiego
 from funkcjeDoChromaDB import readtextfiles, chunksplitter, getembedding
 
 chromaclient = chromadb.HttpClient(host="localhost", port=8000)
-
+# Nie można robić hardcoded ścieżek do plików. To powinna być ścieżka względna.
 textdocspath = r"C:\Users\olekc\danedoTestu"
 text_data = readtextfiles(textdocspath)
 
