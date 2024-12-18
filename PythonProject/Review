@@ -1,0 +1,27 @@
+1. Zakaz używania polskich nazw: plików, funckji itd
+2. Ścieżki powinny być tak ustawione, że niezależnie od tego w jakim fodlerze jest program będzie działa https://stackoverflow.com/questions/21306512/difference-between-relative-path-and-absolute-path-in-javascript
+3. na moje oko ten kod już gdzieś widziałem. Lepiej dochodźcie sami do rozwiązania na tym etapie nauki. Jeszcze będzie czas na kopwiowanie snippetów z internetu
+
+TODO
+1. https://www.youtube.com/watch?v=zTjRZNkhiEU&ab_channel=freeCodeCamp.org
+2. Python https://www.youtube.com/watch?v=QLTdOEn79Rc&list=PLqnslRFeH2UqLwzS0AwKDKLrpYBKzLBy2&ab_channel=PatrickLoeber
+3. https://www.youtube.com/watch?v=CgkZ7MvWUAA&ab_channel=BroCode
+4. https://www.youtube.com/watch?v=_ZvnD73m40o&ab_channel=freeCodeCamp.org
+5. https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882
+
+
+polecam, wygospodarować 2h, w których na spokojnie usiądzicie do tematu nauki potrzebnych rzeczy.
+
+Następny projekt:
+Zacznijcie to robić po nauczeniu się GITa, żeby łatwiej było wam poruszać się w projekcie.
+Trzeba będzie łączyć naukę i programowanie porjektu, zeby wykorzystać nową wiedzę w praktyce (to serio pomaga). Mówiliście, że nuda na studiach to dacie radę :) 
+
+- AI do wykorzystania w marketingu:
+REST API, które udostępnia endpoint POST na który przesyłamy url do strony, następnie pobieramy plik HTML z treścią.
+HTML wrzucamy do Ollama, żeby wygenerować post na social media o podanym artykule.
+
+Gdybyście mieli jakieś pytania to jestem.
+
+
+
+W.
