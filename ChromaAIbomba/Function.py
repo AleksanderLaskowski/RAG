@@ -1,35 +1,32 @@
-import os
-
-def read_files_from_path(path):
-    try:
-        list_of_files = os.listdir(path)
-        return list_of_files
-    except FileNotFoundError:
-        return False
-
-def catch_txt_files(path):
-   files = read_files_from_path(path)
-   txt_files = {}
-   if files == False:
-       return False
-   else:
-       for file in files:
-           if file.endswith(".txt"):
-               with open(f"{path}/{file}", "r") as f:
-                   splitted = split_file(f.read())
-                   for i in range(len(splitted)):
-                        filename = file.removesuffix(".txt") + f"{i}.txt"
-                        txt_files[filename] = splitted[i]
-
-       return txt_files
-
-def split_file(file, size=1000):
-    splitted_file = []
-    for i in range(0, len(file), size):
-        splitted_file.append(file[i:i+size])
-    return splitted_file
-
-# print(catch_txt_files("./data"))
+from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_community.document_loaders import DirectoryLoader, TextLoader
+from langchain_core.documents import Document
 
 
+def load_files(path):
+    loader = DirectoryLoader(path, glob="*.txt", loader_cls=TextLoader)
+    documents = loader.load()
+    txt_files = []
 
+    for doc in documents:
+        file = doc.metadata.get("source")
+        splitted = langchainSplitter(doc.page_content)
+        for i in range(len(splitted)):
+            filename = file.removesuffix(".txt") + f"{i}.txt"
+            new_document = Document(
+                page_content=splitted[i],
+                metadata={
+                    "source": filename,
+                })
+
+            txt_files.append(new_document)
+    return txt_files
+
+def langchainSplitter(file, size=100, overlap=0):
+    textsplitter = RecursiveCharacterTextSplitter(
+        separators=["\n","\n\n", "."," ",""],
+        chunk_size=size,
+        chunk_overlap=overlap
+    )
+    chunks = textsplitter.split_text(file)
+    return chunks
